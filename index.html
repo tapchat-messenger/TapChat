@@ -557,7 +557,6 @@ md-card.feature:hover {
             <h2 id="downloadTitle">Скачать TapChat</h2>
             <p id="downloadSub" class="download-note">Доступно на Android</p>
             <div id="versionDisplay" class="download-version"></div>
-            <div class="footer">© <span id="currentYear"></span> TapChat</div>
             
             <div class="download-actions">
                 <md-button
@@ -575,7 +574,6 @@ md-card.feature:hover {
                 </md-button>
             </div>
         </div>
-
         <div class="footer">© <span id="currentYear"></span> TapChat</div>
     </section>
 </main>
@@ -902,6 +900,7 @@ customElements.whenDefined('md-expressive-theme').then(() => {
 }).catch(showPageAfterM3ELoaded);
 
 setTimeout(showPageAfterM3ELoaded, 3000);
+document.getElementById('currentYear').textContent = new Date().getFullYear();
 </script>
 </body>
 </html>
